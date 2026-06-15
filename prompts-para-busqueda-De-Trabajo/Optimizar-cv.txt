@@ -1,0 +1,2 @@
+Escribe un resumen profesional para mi CV para un rol de [ROL] en [EMPRESA] que refleje la descripcion exacta del
+puesto y limitalo a 350 caracteres o menos en base a la siguiente descripcion del puesto: [JOB DESCRIPTION]
